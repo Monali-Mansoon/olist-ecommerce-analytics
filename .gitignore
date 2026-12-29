@@ -1,0 +1,9 @@
+.venv/
+data/raw/
+data/sample/
+.env
+target/
+logs/
+.user.yml
+__pycache__/
+.ipynb_checkpoints/
